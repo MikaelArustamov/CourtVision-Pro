@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+.idea/
+assets/*.mp4
+assets/downloads/
+assets/calibration.json
+output/
+*.pt
+.DS_Store

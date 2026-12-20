@@ -1,0 +1,68 @@
+video:
+  fps: 30
+  output_width_horizontal: 1920
+  output_height_horizontal: 1080
+  output_width_vertical: 1080
+  output_height_vertical: 1920
+  crf: 14
+  preset: fast
+
+model:
+  weights: yolo11l.pt
+  confidence: 0.35
+  ball_confidence: 0.15
+  court_filter: false
+  referee_filter: false
+  iou: 0.55
+  image_size: 1280
+  device: auto
+
+tracking:
+  review: assets/review_4k.json
+  activation_threshold: 0.20
+  lost_track_buffer: 85
+  minimum_matching_threshold: 0.85
+  minimum_consecutive_frames: 1
+  ema_alpha: 0.42
+  savgol_window: 9
+  savgol_order: 2
+  max_ball_gap: 28
+  stitch_gap: 75
+  coast_frames: 0
+  min_track_frames: 4
+  max_tracks: 50
+
+teams:
+  rolling_window: 45
+  min_samples: 4
+  max_players_per_team: 5
+
+court:
+  length_m: 28.65
+  width_m: 15.24
+  homography_alpha: 0.2
+  calibration: assets/calibration_4k.json
+  auto_calibrate: true
+
+analytics:
+  attacks_right: 0
+  open_separation_m: 2.2
+  min_pass_distance_m: 2.5
+  max_pass_distance_m: 12.0
+  handler_hold_frames: 18
+  max_speed_kmh: 25.0
+  screen_distance_m: 1.2
+  drive_speed_kmh: 14.0
+  transition_speed_kmh: 18.0
+  event_cooldown_seconds: 1.8
+  global_event_cooldown_seconds: 1.0
+
+render:
+  team_names: [NYK, SAS]
+  intro_seconds: 1.3
+  intro_start_seconds: 0.5
+  trail_length: 18
+  team_a_color: [0, 240, 255]
+  team_b_color: [255, 42, 95]
+  font_regular: assets/fonts/Inter.ttf
+  font_mono: assets/fonts/JetBrainsMono.ttf

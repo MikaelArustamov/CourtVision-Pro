@@ -8,3 +8,34 @@ assets/calibration.json
 output/
 *.pt
 .DS_Store
+
+# Local environments and tool caches
+.env
+.env.*
+!.env.example
+.uv-cache/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.vscode/
+*.egg-info/
+build/
+dist/
+*.log
+*.tmp
+
+# Source footage, model exports and local inference caches
+assets/**/*.mkv
+assets/**/*.mov
+assets/**/*.webm
+*.pkl
+*.onnx
+*.engine
+*.mlpackage/
+*.rendering.mp4
+
+# Keep the four requested Episode 1 exports in Git
+/outputs/*
+!/outputs/demo_linkedin_ep1.mp4
+!/outputs/ep1_slide_[123].png

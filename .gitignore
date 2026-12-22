@@ -35,7 +35,8 @@ assets/**/*.webm
 *.mlpackage/
 *.rendering.mp4
 
-# Keep the four requested Episode 1 exports in Git
+# Published demos and breakdown stills
 /outputs/*
 !/outputs/demo_linkedin_ep1.mp4
 !/outputs/ep1_slide_[123].png
+!/outputs/demo_widescreen_v3_apex_16x9.mp4
